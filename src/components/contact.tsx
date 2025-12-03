@@ -17,7 +17,7 @@ export default function ContactWatanAlMajd() {
     const form = e.currentTarget;
     const formData = new FormData(form);
 
-    formData.append("to", "info@watanalmajd.com.ly");
+    formData.append("to", "info@watanalmajdmed.com.ly");
 
     try {
       const response = await fetch("https://relay.eratech.com.ly/send", {
@@ -117,10 +117,10 @@ export default function ContactWatanAlMajd() {
                   البريد الإلكتروني
                 </h4>
                 <a
-                  href="mailto:info@watanalmajd.com.ly"
+                  href="mailto:info@watanalmajdmed.com.ly"
                   className="text-neutral-700 hover:text-rose-500 transition underline"
                 >
-                  info@watanalmajd.com.ly
+                  info@watanalmajdmed.com.ly
                 </a>
               </div>
             </div>

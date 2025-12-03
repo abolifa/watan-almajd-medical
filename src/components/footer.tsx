@@ -89,10 +89,10 @@ export default function Footer() {
             <div className="flex items-center justify-start gap-3">
               <Mail className="w-5 h-5 text-rose-400" />
               <a
-                href="mailto:info@watanalmajd.com.ly"
+                href="mailto:info@watanalmajdmed.com.ly"
                 className="hover:text-rose-400 transition"
               >
-                info@watanalmajd.com.ly
+                info@watanalmajdmed.com.ly
               </a>
             </div>
 
